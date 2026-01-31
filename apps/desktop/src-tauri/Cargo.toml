@@ -1,0 +1,32 @@
+[package]
+name = "my-mobax"
+version = "0.0.3"
+description = "My Mobax desktop app"
+authors = ["you"]
+license = ""
+repository = ""
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "1.5.4", features = [] }
+
+[dependencies]
+anyhow = "1.0.86"
+chrono = "0.4.38"
+crossbeam-channel = "0.5.13"
+futures-util = "0.3.30"
+keyring = "2.3.3"
+log = "0.4.22"
+serde = { version = "1.0.209", features = ["derive"] }
+serde_json = "1.0.127"
+simplelog = "0.12.2"
+sled = "0.34.7"
+sqlx = { version = "0.7.4", default-features = false, features = ["mysql", "postgres", "runtime-tokio-rustls", "chrono"] }
+ssh2 = "0.9.4"
+tauri = { version = "1.5.4", features = ["api-all"] }
+thiserror = "1.0.63"
+tokio = { version = "1.39.3", features = ["time"] }
+uuid = { version = "1.10.0", features = ["v4"] }
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]

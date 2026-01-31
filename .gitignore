@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite / dist
+dist/
+.vite/
+
+# Tauri / Rust
+target/
+
+# OS
+.DS_Store
+
+# macOS App Bundle
+*.app/
+
+# Debug
+debug.log
